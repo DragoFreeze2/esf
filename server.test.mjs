@@ -39,6 +39,8 @@ test('serves index.html on root and protects server files', async () => {
       'lamb-neck-400g.jpg',
       'lamb-neck-800g.jpg',
       'lamb-neck-sandwich.jpg',
+      'lamb-neck-rizo.jpg',
+      'smoked-ribs-rizo.jpg',
       'rice-and-fasolia.jpg',
       'logo.jpg',
     ]) {
